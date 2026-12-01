@@ -24,7 +24,7 @@
     "doc_type": "document"
   },
   {
-    "updated_at": "2026-08-24 09:37:56",
+    "updated_at": "2026-11-02 10:59:42",
     "title": "加入奇匠共创讨论群，获取更多活动资讯",
     "path_id": "mhutlz9w46ze",
     "real_id": "mhutlz9w46ze",
@@ -414,6 +414,14 @@
         "real_id": "mh47p30a87qo",
         "children": [],
         "doc_type": "document"
+      },
+      {
+        "updated_at": "2026-10-29 14:21:00",
+        "title": "3.22操控运动器——制作可驾驶载具与操控技能",
+        "path_id": "mhu0mc0r40jc",
+        "real_id": "mhu0mc0r40jc",
+        "children": [],
+        "doc_type": "document"
       }
     ],
     "article_type": 8,
@@ -479,6 +487,14 @@
         "title": "【奇匠小贴士】「筑星计划」第一期：筑星训练营地",
         "path_id": "mhwkx6rfofja",
         "real_id": "mhwkx6rfofja",
+        "children": [],
+        "doc_type": "document"
+      },
+      {
+        "updated_at": "2026-11-02 18:02:55",
+        "title": "【奇匠小贴士】「筑星计划」第二期：奇匠签约计划",
+        "path_id": "mh9xw6rzpvgm",
+        "real_id": "mh9xw6rzpvgm",
         "children": [],
         "doc_type": "document"
       }
